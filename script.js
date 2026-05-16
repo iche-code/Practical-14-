@@ -83,6 +83,12 @@ const projects = [
     description: "SEO-оптимізація",
     image: "https://via.placeholder.com/200.webp"
   },
+
+{
+    title: "Практична 14",
+    description: "Git та деплой",
+    image: "https://via.placeholder.com/200.webp"
+  },
 ];
 
 // =====================
